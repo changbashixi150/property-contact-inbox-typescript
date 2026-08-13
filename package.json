@@ -1,0 +1,13 @@
+{
+  "name": "property-contact-inbox-typescript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "tsx src/property-contact.test.ts",
+    "demo": "tsx scripts/send-contact.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
